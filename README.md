@@ -4,9 +4,8 @@
 
 ## تحميل التطبيق (APK)
 
-ادخل على صفحة **[Releases](https://github.com/mh4241214-hash/masroofi-android/releases)** وحمّل:
-- **`masroofi-arm64.apk`** *(18 MB — موصى به لمعظم موبايلات أندرويد الحديثة)*
-- **`masroofi-release.apk`** *(50 MB — نسخة شاملة لجميع المعالجات)*
+- **[اضغط هنا لتحميل masroofi-arm64.apk مباشرة](https://github.com/mh4241214-hash/masroofi-android/raw/main/releases/masroofi-arm64.apk)** *(18 MB — متوافق مع معظم موبايلات أندرويد الحديثة)*
+- أو افتح [صفحة الملف على GitHub](https://github.com/mh4241214-hash/masroofi-android/blob/main/releases/masroofi-arm64.apk) واضغط **Download raw file**.
 
 ## المزايا
 - **إعداد المرتب الشهري** مع اختيار العملة (`ج.م`، `ر.س`، `د.إ`، `د.ك`، `د.أ`، `$`).
